@@ -24,17 +24,33 @@ void count_zeros() {
     (void)zeros;
 }
 
+void count_multiples() {
+    int count = 0;
+    for (int i = 1; i <= 100; ++i) {
+        if (i % 7 == 0) count += 1;
+    }
+    (void)count;
+}
+
+void mod_cycle() {
+    int acc = 0;
+    for (int i = 0; i < 20; ++i) acc = (acc + i * 3) % 7;
+    (void)acc;
+}
+
 extern "C" int placid_beacon();
-extern "C" void still_crescent();
-extern "C" void misty_quartz();
-extern "C" void radiant_beacon();
+extern "C" void vivid_beacon();
+extern "C" void subtle_maple();
+extern "C" void calm_beacon();
 
 int main() {
     vector_reverse();
     min_of_two();
     count_zeros();
-    still_crescent();
-    misty_quartz();
-    radiant_beacon();
+    count_multiples();
+    mod_cycle();
+    vivid_beacon();
+    subtle_maple();
+    calm_beacon();
     return placid_beacon();
 }
