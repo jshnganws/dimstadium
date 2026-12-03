@@ -24,26 +24,17 @@ void count_zeros() {
     (void)zeros;
 }
 
-void count_multiples() {
-    int count = 0;
-    for (int i = 1; i <= 100; ++i) {
-        if (i % 7 == 0) count += 1;
-    }
-    (void)count;
-}
-
 extern "C" int placid_beacon();
-extern "C" void vivid_thorn();
-extern "C" void silver_orbit();
-extern "C" void placid_quartz();
+extern "C" void still_crescent();
+extern "C" void misty_quartz();
+extern "C" void radiant_beacon();
 
 int main() {
     vector_reverse();
     min_of_two();
     count_zeros();
-    count_multiples();
-    vivid_thorn();
-    silver_orbit();
-    placid_quartz();
+    still_crescent();
+    misty_quartz();
+    radiant_beacon();
     return placid_beacon();
 }
